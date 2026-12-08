@@ -9,12 +9,12 @@
       "discord": "Sir Everard#1198"
     }
   ],
-  "url": "https://github.com/RollAdvantage/rolladvantage-token-stamp-2-foundry",
-  "manifest": "https://raw.githubusercontent.com/RollAdvantage/rolladvantage-token-stamp-2-foundry/master/dist/module.json",
-  "download": "https://github.com/RollAdvantage/rolladvantage-token-stamp-2-foundry/raw/master/releases/tokenstamp2-foundry-module-latest.zip",
-  "readme": "https://github.com/RollAdvantage/rolladvantage-token-stamp-2-foundry/blob/master/releases/README.md",
-  "changelog": "https://github.com/RollAdvantage/rolladvantage-token-stamp-2-foundry/blob/master/releases/CHANGELOG.md",
-  "bugs": "https://github.com/RollAdvantage/rolladvantage-token-stamp-2-foundry/issues",
+  "url": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry",
+  "manifest": "https://raw.githubusercontent.com/ajvs0003/rolladvantage-token-stamp-2-foundry/master/module.json",
+  "download": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/raw/master/releases/tokenstamp2-foundry-module-latest.zip",
+  "readme": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/blob/master/README.md",
+  "changelog": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/blob/master/releases/CHANGELOG.md",
+  "bugs": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/issues",
   "compatibility": {
     "minimum": "13",
     "verified": "14"

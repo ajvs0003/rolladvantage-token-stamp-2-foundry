@@ -1,0 +1,28 @@
+{
+  "id": "rolladvantage-token-stamp-2-foundry",
+  "title": "Token Stamp 2 for Foundry VTT - RollAdvantage.com",
+  "description": "Integration for Token Stamp 2 on RollAdvantage.com",
+  "version": "1.3.0",
+  "authors": [
+    {
+      "name": "Chad Keating",
+      "discord": "Sir Everard#1198"
+    }
+  ],
+  "url": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry",
+  "manifest": "https://raw.githubusercontent.com/ajvs0003/rolladvantage-token-stamp-2-foundry/master/module.json",
+  "download": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/raw/master/releases/tokenstamp2-foundry-module-latest.zip",
+  "readme": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/blob/master/README.md",
+  "changelog": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/blob/master/releases/CHANGELOG.md",
+  "bugs": "https://github.com/ajvs0003/rolladvantage-token-stamp-2-foundry/issues",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "scripts": [
+    "rolladvantage-token-stamp-2-foundry.js"
+  ],
+  "styles": [
+    "rolladvantage-token-stamp-2-foundry.css"
+  ]
+}
